@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Advisor"
+  short_description: "Scan your project and suggest what to do next"
+  default_prompt: "Look at my project and tell me what I should work on next."
